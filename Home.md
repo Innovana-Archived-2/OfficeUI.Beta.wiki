@@ -3,6 +3,8 @@
 OfficeUI is a project that aims to mimic the Office 2013 User Interface for web elements.
 With this project, you should be able to recreate an Office ribbon for usage in any web application.
 
+This project has been written in **[AngularJS](https://angularjs.org/)** and can be adapted when you know something about AngularJS.
+
 ### Tested browsers
 
 The project has been tested with the following browsers:
